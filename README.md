@@ -2,7 +2,7 @@
 
 I'm in my final year of a B.Tech in Computer Science and Engineering at MGM University. I build web applications and search tools with Python and TypeScript. I'm looking for backend and full-stack internships or entry-level software engineering roles.
 
-[LinkedIn](https://www.linkedin.com/in/rohan-kadam-343b82383/) · [CampusAI demo (3 min 24 sec)](https://github.com/rohan26-bit/CampusAI/releases/tag/v3.0.1) · [PROXIS live site](https://proxis.in) · [SOET Connect screenshots](https://github.com/rohan26-bit/SOET-Connect#screenshots)
+[LinkedIn](https://www.linkedin.com/in/rohan-kadam-343b82383/) · [CampusAI demo (3 min 24 sec)](https://github.com/rohan26-bit/CampusAI/releases/tag/v3.0.1) · [PROXIS live site](https://proxis.in) · [SOET Connect live portal](https://soet-connect.vercel.app/)
 
 ## Selected projects
 
@@ -30,7 +30,7 @@ Our team built an alumni portal for students, alumni and administrators at MGM U
 
 A student could open an event before the deadline and submit after it closed. I [moved the final eligibility and deadline checks into the database transaction](https://github.com/rohan26-bit/SOET-Connect/pull/118) so the portal can reject a late registration even if the form is still open.
 
-*Next.js, React, TypeScript, FastAPI, Supabase PostgreSQL*
+*Next.js, React, TypeScript, FastAPI, Supabase PostgreSQL* · [Screenshots](https://github.com/rohan26-bit/SOET-Connect#screenshots)
 
 ### [BlockBazaar](https://github.com/rohan26-bit/blockbazaar) · Ethereum marketplace prototype
 
