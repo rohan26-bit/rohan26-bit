@@ -4,7 +4,7 @@ I'm in my final year of a B.Tech in Computer Science and Engineering at MGM Univ
 
 [LinkedIn](https://www.linkedin.com/in/rohan-kadam-343b82383/) · [CampusAI demo (3 min 24 sec)](https://github.com/rohan26-bit/CampusAI/releases/tag/v3.0.1) · [PROXIS live site](https://proxis.in) · [SOET Connect live portal](https://soet-connect.vercel.app/)
 
-## Selected projects
+## Featured projects
 
 ### [CampusAI](https://github.com/rohan26-bit/CampusAI) · Search and Q&A for course materials
 
@@ -32,11 +32,9 @@ A student could open an event before the deadline and submit after it closed. I 
 
 *Next.js, React, TypeScript, FastAPI, Supabase PostgreSQL* · [Screenshots](https://github.com/rohan26-bit/SOET-Connect#screenshots)
 
-### [BlockBazaar](https://github.com/rohan26-bit/blockbazaar) · Ethereum marketplace prototype
+---
 
-I extended a tutorial marketplace with product search, category filters and price sorting. I also [set up GitHub Actions](https://github.com/rohan26-bit/blockbazaar/pull/2) to test the Solidity contracts on a local Ganache network and build the React app on every pull request.
-
-*React, JavaScript, Solidity, Web3.js, Truffle, Ganache* · [Screenshots](https://github.com/rohan26-bit/blockbazaar#screenshots)
+**Also on GitHub** · [BlockBazaar](https://github.com/rohan26-bit/blockbazaar) is an Ethereum marketplace prototype based on a tutorial. I added search, filters and sorting, then [automated Solidity tests and React builds](https://github.com/rohan26-bit/blockbazaar/pull/2) with GitHub Actions. [Screenshots](https://github.com/rohan26-bit/blockbazaar#screenshots)
 
 ## Skills and interests
 
